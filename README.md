@@ -112,6 +112,12 @@
 └─────────────────────────────────────────────────────────────────────┘
 ```
 
+### ✉️ [Email Tools — Email deliverability & developer utilities](https://tools.emailsig.website/)
+
+![Next.js][badge-nextjs] ![React][badge-react] ![Cloudflare edge][badge-cloudflare-edge]
+
+An open-source, self-hostable suite of eight account-free tools: Email Validator, SPF/DKIM/DMARC Spam Checker, Header Analyzer, Temp Mail, Permutator, Extractor, and Mailto/Name Generators. Client-side utilities process data in your browser without uploads.
+
 ### 🧩 [PaTTTerns — AI seamless pattern generator](https://pattterns.ca/)
 
 ![Next.js][badge-nextjs] ![React][badge-react] ![Cloudflare edge][badge-cloudflare-edge]
